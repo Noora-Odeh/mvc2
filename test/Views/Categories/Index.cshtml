@@ -1,8 +1,13 @@
 ﻿<h1>hello</h1>
 
+<a href="/categories/create">Create</a>
 <ul>
     @foreach (var category in Model)
     {
-        <li>@category.Name <a href="/categories/details/@category.Id">Details</a></li>
+        <li>@category.Name
+            <a href="/categories/details/@category.Id" class="btn btn-outline-info">Details</a>
+            <a href="/categories/delete/@category.Id" class="btn btn-outline-danger">Delete</a>
+            <a class="btn btn-warning" href="/Categories/Edit/@category.Id">Edit</a>
+            </li>
     }
 </ul>
